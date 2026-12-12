@@ -1,5 +1,5 @@
-# Python Scripts
+# Python Mini Projects
 
-This repository contains a collection of python scripts (applications, automations & data).
+This repository contains a collection of python mini projects.
 
 
